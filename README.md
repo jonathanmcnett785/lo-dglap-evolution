@@ -8,8 +8,8 @@ gluon and quark-singlet PDFs, from Q = 1 to 10 GeV (fixed n_f = 3).
     python toy_dglap_evolution.py
 
 ## Results
-![Evolved PDFs](dglap_pdfs.png)
-![Momentum fractions](dglap_momentum.png)
+![Evolved PDFs](Figure_1.png)
+![Momentum fractions](Figure_2.png)
 
 Mellin moments (N = 2, 3, 4) at 10 GeV agree with the analytic
 one-loop solution to within 0.004%.
